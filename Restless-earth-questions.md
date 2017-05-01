@@ -1,7 +1,7 @@
 
 Explain the formation of fold mountains - (4 mark question)
 
-Fold mountains are formed when a destructive plate boundaries collide with each other causing both plates to rise.Where an area of sea separates two plates, sediments settle on the sea floor in depressions called geosynclines. These sediments gradually become compressed into sedimentary rock. When the two plates move towards each other again, the layers of sedimentary rock on the sea floor become crumpled and folded. Eventually the sedimentary rock appears above sea level as a range of fold mountains.
+Fold mountains are formed when destructive plate boundaries collide with each other causing the plates to rise. Where an ocean separates two tectonic plates, the sediments in-between the 2 destructive plates settle on the sea floor in depressions called geosynclines. These sediments gradually become compressed into sedimentary rock. When the two plates move towards each other again, the layers of sedimentary rock on the sea floor become crumpled and folded. Eventually the sedimentary rock appears above sea level as a range of fold mountains.
 
 Use a case study to discuss the immediate and long term response to a volcano eruption you have studied. (8 mark question)
 
